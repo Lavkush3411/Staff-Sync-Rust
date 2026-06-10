@@ -1,5 +1,7 @@
 use axum::{Router, routing::get};
-pub fn router()->Router {
+
+use crate::app::AppState;
+pub fn router()->Router<AppState> {
     Router::new().route("/", get(user))
 
 
